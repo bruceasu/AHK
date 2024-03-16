@@ -1,0 +1,6 @@
+强烈建议你把 BTT库 及 引用库 放 AHK 公用 Lib 目录里。
+
+也就是说，把 BTT.ahk 、 Gdip_All.ahk 、 NonNull.ahk 放下面目录里（没有就手动新建）
+
+C:\我的电脑\Documents\AutoHotkey\Lib
+这样你在每次使用的时候，就不需要再 #Include BTT.ahk 了。

@@ -120,6 +120,7 @@ w::
 x::
 y::
 z::
+;::
 srf_all_input := srf_all_input . A_ThisHotkey
 gosub srf_tooltip
 return
